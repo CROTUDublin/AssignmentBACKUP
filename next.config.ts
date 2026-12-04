@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
+    //Had unoptimized = true for the before photo
     remotePatterns: [
       {
         protocol: "https",

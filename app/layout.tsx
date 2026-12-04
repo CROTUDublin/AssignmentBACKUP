@@ -1,4 +1,5 @@
-// app/layout.tsx
+// Needed for the products
+//Unchanged from my task 1 layout 
 import "./globals.css";
 import Link from "next/link";
 
@@ -18,14 +19,14 @@ export default function RootLayout({
             Home
           </Link>
 
-          <Link href="/search">
-            <span>⌕</span>
-            Search
+          <Link href="/products">
+            <span>☰</span>
+            Products
           </Link>
 
-          <Link href="/profile">
-            <span>○</span>
-            Profile
+          <Link href="/products/add">
+            <span>+</span>
+            Add
           </Link>
         </nav>
       </body>
